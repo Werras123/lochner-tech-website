@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lochner Tech | Industrial-Grade Automation & Monitoring</title>
+  <!-- Google Fonts: Outfit & Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Floating Navigation -->
+  <header class="main-header">
+    <div class="header-container">
+      <a href="#" class="logo">
+        <span class="logo-icon"></span>
+        <span class="logo-text">LOCHNER<span class="highlight">TECH</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#ecosystem">Ecosystem</a>
+        <a href="#use-cases">Use Cases</a>
+        <a href="#dashboard">Live Demo</a>
+        <a href="#hardware">Hardware</a>
+        <a href="#chill-loc">Chill-LOC</a>
+      </nav>
+      <a href="#contact" class="btn btn-nav">Deploy Node</a>
+      <button class="mobile-toggle" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <canvas id="network-canvas" class="hero-bg-canvas"></canvas>
+    <div class="container hero-content">
+      <div class="badge-glow">INDUSTRIAL IOT SYSTEM</div>
+      <h1 class="hero-title">Built to Control the<br><span class="cyan-glow">Hard Stuff.</span></h1>
+      <p class="hero-subtext">
+        Rugged, local-first automation and telemetry monitoring designed for South African conditions. Engineered for farms, commercial refrigeration, energy networks, and remote smart infrastructure.
+      </p>
+      <div class="hero-actions">
+        <a href="#ecosystem" class="btn btn-primary">Explore Ecosystem</a>
+        <a href="#dashboard" class="btn btn-secondary">Interactive Dashboard</a>
+        <a href="#contact" class="btn btn-glowing">Request Consultation</a>
+      </div>
+    </div>
+    <div class="hero-scroller">
+      <span class="scroll-dot"></span>
+    </div>
+  </section>
+
+  <!-- Section 2: Ecosystem -->
+  <section id="ecosystem" class="section ecosystem-section">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">ARCHITECTURAL OVERVIEW</span>
+        <h2>One Ecosystem. Total Control.</h2>
+        <p class="section-desc">
+          From edge relays to MQTT secure clouds, Lochner Tech nodes form a resilient mesh network designed to keep your operations visible and reactive.
+        </p>
+      </div>
+
+      <div class="ecosystem-layout">
+        <!-- Interactive Node Map Diagram -->
+        <div class="node-map-container">
+          <svg class="node-map-svg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid meet">
+            <!-- Connection lines -->
+            <path d="M 150 250 L 400 150" class="conn-line active-line" />
+            <path d="M 150 250 L 400 350" class="conn-line active-line" />
+            <path d="M 650 250 L 400 150" class="conn-line active-line" />
+            <path d="M 650 250 L 400 350" class="conn-line active-line" />
+            <path d="M 400 150 L 400 350" class="conn-line active-line" />
+            <path d="M 150 250 C 300 200, 500 200, 650 250" class="conn-line" />
+
+            <!-- Flowing packets (circles animating along paths) -->
+            <circle r="4" class="packet" style="animation-delay: 0s;"><animateMotion dur="4s" repeatCount="indefinite" path="M 150 250 L 400 150" /></circle>
+            <circle r="4" class="packet" style="animation-delay: 1.5s;"><animateMotion dur="5s" repeatCount="indefinite" path="M 150 250 L 400 350" /></circle>
+            <circle r="4" class="packet" style="animation-delay: 0.8s;"><animateMotion dur="4s" repeatCount="indefinite" path="M 650 250 L 400 150" /></circle>
+            <circle r="4" class="packet" style="animation-delay: 2.2s;"><animateMotion dur="6s" repeatCount="indefinite" path="M 400 350 L 400 150" /></circle>
+
+            <!-- Node Circles -->
+            <g class="svg-node" transform="translate(150, 250)">
+              <circle r="45" class="node-base" />
+              <circle r="38" class="node-inner" />
+              <text y="5" class="node-label">EDGE SW</text>
+            </g>
+            <g class="svg-node" transform="translate(400, 150)">
+              <circle r="55" class="node-base broker-node" />
+              <circle r="48" class="node-inner" />
+              <text y="5" class="node-label broker-label">LOCAL BRKR</text>
+            </g>
+            <g class="svg-node" transform="translate(400, 350)">
+              <circle r="45" class="node-base" />
+              <circle r="38" class="node-inner" />
+              <text y="5" class="node-label">CHILL-LOC</text>
+            </g>
+            <g class="svg-node" transform="translate(650, 250)">
+              <circle r="45" class="node-base" />
+              <circle r="38" class="node-inner" />
+              <text y="5" class="node-label">TFT PANEL</text>
+            </g>
+          </svg>
+        </div>
+
+        <!-- Ecosystem Features -->
+        <div class="ecosystem-features">
+          <div class="feature-item">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24"><path d="M4 6h16v2H4zm0 5h16v2H4zm0 5h16v2H4z" fill="currentColor"/></svg>
+            </div>
+            <div>
+              <h3>Premium Touch Panels</h3>
+              <p>Hardware dashboards that install in wall switch enclosures, offering local-first tactile controls.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 10h-4v4h-2v-4H7v-2h4V7h2v4h4v2z" fill="currentColor"/></svg>
+            </div>
+            <div>
+              <h3>Rugged Relay Nodes</h3>
+              <p>Opto-isolated outputs, heavy-duty contactors, and transients protection built for voltage drops.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z" fill="currentColor"/></svg>
+            </div>
+            <div>
+              <h3>Chill-LOC Cold Chain</h3>
+              <p>High-precision thermal logging nodes with audit reports and power outage failsafes.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Real World Use -->
+  <section id="use-cases" class="section use-cases-section">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">ENGINEERED DEPLOYMENTS</span>
+        <h2>Built for South African Operations</h2>
+        <p class="section-desc">
+          No cloud-dependent toys. Our systems operate independently on-site, syncing to dashboards when the network is online.
+        </p>
+      </div>
+
+      <div class="use-cases-grid">
+        <!-- Card 1 -->
+        <div class="use-card">
+          <div class="use-icon-wrapper">
+            <svg class="use-icon" viewBox="0 0 24 24"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM19 18H6c-2.21 0-4-1.79-4-4 0-2.05 1.53-3.76 3.56-3.97l1.07-.11.5-.95C8.08 7.14 9.94 6 12 6c2.62 0 4.88 1.86 5.39 4.43l.3 1.5 1.53.11c1.56.1 2.78 1.41 2.78 2.96 0 1.65-1.35 3-3 3z" fill="currentColor"/></svg>
+          </div>
+          <h3>Smart Agriculture</h3>
+          <p>
+            Automate center-pivot pumps, monitor water reservoir levels with pressure transducers, toggle secure security gates, and manage grid/solar supply transitions.
+          </p>
+          <div class="card-glow"></div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="use-card highlight-card">
+          <div class="use-icon-wrapper">
+            <svg class="use-icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z" fill="currentColor"/></svg>
+          </div>
+          <h3>Chill-LOC Refrigeration</h3>
+          <p>
+            Protect high-value stock. Real-time logging of refrigeration rooms, blast freezers, and dry lockers. Immediate sirens and notifications before temperatures breach critical limits.
+          </p>
+          <div class="card-glow"></div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="use-card">
+          <div class="use-icon-wrapper">
+            <svg class="use-icon" viewBox="0 0 24 24"><path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3zm5 15h-2v-6H9v6H7v-7.81l5-4.5 5 4.5V18z" fill="currentColor"/></svg>
+          </div>
+          <h3>Smart Infrastructure</h3>
+          <p>
+            Deploy local geyser controllers, control high-load backup generators, isolate branch breakers, and manage perimeter lighting nodes across facilities.
+          </p>
+          <div class="card-glow"></div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="use-card">
+          <div class="use-icon-wrapper">
+            <svg class="use-icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z" fill="currentColor"/></svg>
+          </div>
+          <h3>Operational Visibility</h3>
+          <p>
+            Consolidate alerts, verify telemetry histories, track uptime audits, and diagnose remote edge switches from a unified SCADA-style operations console.
+          </p>
+          <div class="card-glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Live Dashboard Simulator -->
+  <section id="dashboard" class="section dashboard-section">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">LIVE CONTROLS</span>
+        <h2>Local-First. Broker-Connected.</h2>
+        <p class="section-desc">
+          Interact with the live simulation of a Lochner Tech Smart Node below. Click buttons, toggle relays, and watch telemetry react instantly.
+        </p>
+      </div>
+
+      <!-- Dashboard Mockup Wrapper -->
+      <div class="dashboard-mockup">
+        <!-- Mockup Header -->
+        <div class="mockup-header">
+          <div class="mockup-controls">
+            <span class="ctrl-dot"></span>
+            <span class="ctrl-dot"></span>
+            <span class="ctrl-dot"></span>
+          </div>
+          <div class="mockup-title">lochner_node_4r_0001 // Core SCADA console</div>
+          <div class="mqtt-indicator">
+            <span class="pulse-indicator"></span>
+            <span class="mqtt-text">MQTT ONLINE</span>
+          </div>
+        </div>
+
+        <!-- Mockup Body Grid -->
+        <div class="mockup-body">
+          <!-- Left Panel: Relay Controls -->
+          <div class="controls-panel">
+            <h3>Output Channel Matrix</h3>
+            
+            <div class="relay-card" id="card-r1">
+              <div class="relay-info">
+                <div class="relay-id-badge">R1</div>
+                <div>
+                  <h4 class="relay-name">LIGHTS</h4>
+                  <p class="relay-status-text">OUTPUT DE-ENERGIZED</p>
+                </div>
+              </div>
+              <button class="toggle-btn" data-relay="0">
+                <span class="toggle-slider"></span>
+              </button>
+            </div>
+
+            <div class="relay-card" id="card-r2">
+              <div class="relay-info">
+                <div class="relay-id-badge">R2</div>
+                <div>
+                  <h4 class="relay-name">PUMP</h4>
+                  <p class="relay-status-text">OUTPUT DE-ENERGIZED</p>
+                </div>
+              </div>
+              <button class="toggle-btn" data-relay="1">
+                <span class="toggle-slider"></span>
+              </button>
+            </div>
+
+            <div class="relay-card" id="card-r3">
+              <div class="relay-info">
+                <div class="relay-id-badge">R3</div>
+                <div>
+                  <h4 class="relay-name">FAN</h4>
+                  <p class="relay-status-text">OUTPUT DE-ENERGIZED</p>
+                </div>
+              </div>
+              <button class="toggle-btn" data-relay="2">
+                <span class="toggle-slider"></span>
+              </button>
+            </div>
+
+            <div class="relay-card" id="card-r4">
+              <div class="relay-info">
+                <div class="relay-id-badge">R4</div>
+                <div>
+                  <h4 class="relay-name">GATE</h4>
+                  <p class="relay-status-text">OUTPUT DE-ENERGIZED</p>
+                </div>
+              </div>
+              <button class="toggle-btn" data-relay="3">
+                <span class="toggle-slider"></span>
+              </button>
+            </div>
+
+            <div class="master-actions">
+              <button class="btn btn-primary" id="all-on-btn">ALL ON</button>
+              <button class="btn btn-secondary" id="all-off-btn">ALL OFF</button>
+            </div>
+          </div>
+
+          <!-- Right Panel: Telemetry Graph & Live Logs -->
+          <div class="telemetry-panel">
+            <div class="stats-row">
+              <div class="stat-box">
+                <span class="stat-label">Core Temp</span>
+                <span class="stat-value" id="live-temp">24.0°C</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-label">Humidity</span>
+                <span class="stat-value" id="live-hum">44%</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-label">RSSI Signal</span>
+                <span class="stat-value">-54 dBm</span>
+              </div>
+            </div>
+
+            <div class="chart-wrapper">
+              <div class="chart-header">
+                <h3>Live Environmental History</h3>
+                <span class="sampling-rate">Update rate: 1.0Hz</span>
+              </div>
+              <div class="canvas-container">
+                <canvas id="telemetry-chart"></canvas>
+              </div>
+            </div>
+
+            <!-- Terminal output log -->
+            <div class="terminal-wrapper">
+              <div class="terminal-header">
+                <span>MQTT Broker Console Log</span>
+                <button class="terminal-clear" id="clear-console">Clear</button>
+              </div>
+              <div class="terminal-body" id="log-terminal">
+                <div class="log-row sys">[SYS] Initializing local MQTT sync client...</div>
+                <div class="log-row sys">[SYS] Subscribed to topic: lochner/nodes/lt_4r_0001/commands</div>
+                <div class="log-row success">[MQTT] Connected to European Cloud Broker.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Hardware Showcase -->
+  <section id="hardware" class="section hardware-section">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">ENGINEERED HARDWARE</span>
+        <h2>Built for the Field. Not the Lab.</h2>
+        <p class="section-desc">
+          South African operations demand rugged hardware. Real steel enclosures, isolated SPI display lines, and tested high-temperature PCBs.
+        </p>
+      </div>
+
+      <div class="hardware-showcase-grid">
+        <!-- Device 1 -->
+        <div class="hardware-card">
+          <div class="hw-img-container">
+            <img src="assets/controller.png" alt="Lochner Tech DIN Controller Node" class="hw-img">
+            <div class="image-overlay"></div>
+          </div>
+          <div class="hw-content">
+            <div class="hw-tag">LT-CORE-N4</div>
+            <h3>DIN-Rail Controller Node</h3>
+            <p>DIN-rail integrated ESP32-C6 automation controller. Opto-isolated relay outputs, direct line voltage inputs, and transient surge filters.</p>
+          </div>
+        </div>
+
+        <!-- Device 2 -->
+        <div class="hardware-card">
+          <div class="hw-img-container">
+            <img src="assets/panel.png" alt="Lochner Tech Touch Switch Panel" class="hw-img">
+            <div class="image-overlay"></div>
+          </div>
+          <div class="hw-content">
+            <div class="hw-tag">LT-TFT-2P8</div>
+            <h3>TFT Switch Control Panel</h3>
+            <p>A beautiful 2.8" glass touch switch control interface. Fits standard wall mount cavities, enabling local bypass commands when networks fail.</p>
+          </div>
+        </div>
+
+        <!-- Device 3 -->
+        <div class="hardware-card">
+          <div class="hw-img-container">
+            <img src="assets/refrigeration.png" alt="Chill-LOC Thermal Probe" class="hw-img">
+            <div class="image-overlay"></div>
+          </div>
+          <div class="hw-content">
+            <div class="hw-tag">LT-CHILL-PROBE</div>
+            <h3>Chill-LOC Thermal Node</h3>
+            <p>Hermetically-sealed temperature monitoring module with direct backup batteries, ensuring zero data loss during power outages.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 6: Chill-LOC cold-chain -->
+  <section id="chill-loc" class="section chill-loc-section">
+    <div class="container">
+      <div class="chill-loc-layout">
+        <div class="chill-content">
+          <span class="section-tag section-tag-warn">COLD CHAIN COMPLIANCE</span>
+          <h2>Cold Chain Intelligence.</h2>
+          <p>
+            Refrigeration compliance in farms and shipping logistics is about operational outcomes, not sensor specifications. Chill-LOC nodes deliver secure telemetry direct to audit dashboards, verifying temperatures remain inside tight boundaries.
+          </p>
+
+          <ul class="audit-list">
+            <li>
+              <span class="bullet-glow"></span>
+              <strong>Audit-Ready Compliance Reports:</strong> Export historical sensor telemetry satisfying HACCP audits instantly.
+            </li>
+            <li>
+              <span class="bullet-glow"></span>
+              <strong>Predictive Defrost Cycle Detection:</strong> Algorithmic monitoring identifies when coils are freezing up before blockages occur.
+            </li>
+            <li>
+              <span class="bullet-glow"></span>
+              <strong>Power Fault Resiliency:</strong> Dual lithium backup cells keep sensors reading and logging when external grid power is lost.
+            </li>
+            <li>
+              <span class="bullet-glow"></span>
+              <strong>Multi-Room Aggregation:</strong> Monitor cold rooms, blast freezers, and holding lockers in one local interface.
+            </li>
+          </ul>
+
+          <a href="#contact" class="btn btn-primary">Deploy Chill-LOC</a>
+        </div>
+
+        <!-- Chill-LOC simulated real-time logs terminal -->
+        <div class="chill-terminal">
+          <div class="terminal-header">
+            <span>Chill-LOC Active Telemetry Audit Monitor</span>
+            <span class="terminal-status active">MONITORING</span>
+          </div>
+          <div class="audit-terminal-body" id="audit-log-terminal">
+            <!-- Simulated logs will slide in here via JS -->
+            <div class="log-row info"><span class="log-time">23:41:00</span> [NODE_CHILL_01] Temperature verified: -18.4°C (Normal)</div>
+            <div class="log-row info"><span class="log-time">23:40:00</span> [NODE_CHILL_01] Temperature verified: -18.6°C (Normal)</div>
+            <div class="log-row info"><span class="log-time">23:39:00</span> [NODE_CHILL_01] Temperature verified: -18.5°C (Normal)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 7: Final CTA / Contact Form -->
+  <section id="contact" class="section contact-section">
+    <canvas id="footer-canvas" class="footer-bg-canvas"></canvas>
+    <div class="container contact-container">
+      <div class="contact-info">
+        <h2>Build Smarter Infrastructure.</h2>
+        <p>
+          Discuss your farm, cold chain facility, or commercial smart switch deployment. We engineer local-first controllers that solve power cuts, hardware drops, and connectivity loss.
+        </p>
+        <div class="office-location">
+          <svg class="location-icon" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="currentColor"/></svg>
+          <div>
+            <strong>Lochner Tech Engineering Headquarters</strong>
+            <p>Cape Town, South Africa</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Inquiry Form -->
+      <form class="contact-form" id="consultation-form">
+        <h3>Request Technical Specification</h3>
+        
+        <div class="form-group">
+          <label for="name">Engineer Name</label>
+          <input type="text" id="name" required placeholder="e.g. Werner Lochner">
+        </div>
+
+        <div class="form-group">
+          <label for="email">Work Email</label>
+          <input type="email" id="email" required placeholder="e.g. werner@lochner.co.za">
+        </div>
+
+        <div class="form-group">
+          <label for="application">Primary Application</label>
+          <select id="application" required>
+            <option value="" disabled selected>Select application area...</option>
+            <option value="farming">Farming & Pump Systems</option>
+            <option value="cold-chain">Cold-Chain & Refrigeration Monitoring</option>
+            <option value="infrastructure">Smart Switching & Geysers</option>
+            <option value="custom">Custom Industrial IoT Integrations</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="nodes">Estimated Node Count</label>
+          <input type="number" id="nodes" min="1" max="1000" placeholder="e.g. 15">
+        </div>
+
+        <div class="form-group">
+          <label for="message">Infrastructure Brief / Requirements</label>
+          <textarea id="message" rows="4" placeholder="Briefly describe pumps, cold storage sizes, or geysers you need to control..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-submit">Submit Brief</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Main Footer -->
+  <footer class="main-footer">
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Lochner Tech Ltd. All Rights Reserved. South African Engineered.</p>
+      <div class="footer-links">
+        <a href="#ecosystem">Ecosystem</a>
+        <a href="#use-cases">Use Cases</a>
+        <a href="#dashboard">Console</a>
+        <a href="#hardware">Hardware</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
